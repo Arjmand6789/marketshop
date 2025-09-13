@@ -3,4 +3,4 @@ export async function Photo() {
   
   return data;
 }
-Photo([5]);
+Photo();

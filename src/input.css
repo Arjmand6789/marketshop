@@ -1,3 +1,8 @@
 @import "tailwindcss";
 
-
+.description {
+  white-space: nowrap; /* Keep text on one line */
+  overflow: hidden; /* Hide anything that overflows */
+  text-overflow: ellipsis; /* Add "..." to hidden text */
+  width: 200px; /* Or any fixed width */
+}

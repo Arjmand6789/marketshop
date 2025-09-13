@@ -1,5 +1,5 @@
 function renderPhoto(list, container) {
-  container.innerHTML=""
+  container.innerHTML = "";
   list.forEach((Photo) => {
     const card = document.createElement("div");
 
@@ -15,13 +15,13 @@ function renderPhoto(list, container) {
                     <div class=" pt-2  w-[270px] h-[50px] ">
                         <div class=" gap-[10px] flex">
                         <p class=" text-[#000000a1] text-[12px]">${Photo.title}</p>
-                        <input class=" w-[20px] h-[20px]  " type="color">
+                        <input class=" w-[20px] h-[20px] " type="color">
                         <span class=" text-[10px] text-[#000000a1]">+5</span>
                         </div>
                         
-                        <div class=" flex flex-wrap justify-between">
+                        <div class="  flex flex-wrap w-[200px] justify-between">
                         <span class=" text-[14px]">$ 199</span>
-                        <span><p class=" text-[12px]">${Photo.description}</p></span>
+                        <span><p class=" description  text-[12px]">${Photo.description}</p></span>
                         </div>
                         
                     </div>
