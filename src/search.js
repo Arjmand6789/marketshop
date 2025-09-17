@@ -6,4 +6,4 @@ export function finde(list, keyword) {
 
  return filterPhoto;
 
-}
+  }
